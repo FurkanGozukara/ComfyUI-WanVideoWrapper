@@ -1,3 +1,74 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# ComfyUI WanVideoWrapper: Wan 2.1 and 2.2 Video Nodes
+
+**Kijai's ComfyUI nodes for Wan video and related models such as MultiTalk, FantasyTalking and HuMo, with SECourses fixes for current ComfyUI versions.**
+
+<a href="https://www.patreon.com/posts/105023709"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="ComfyUI Auto Installer: 1-Click Windows, Linux &amp; Cloud With Presets"></a>
+<a href="https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=8cMIwS9qo4M"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://www.patreon.com/posts/105023709)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [kijai/ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper)
+
+WanVideoWrapper by kijai runs Wan video models in ComfyUI with its own nodes. New models built around Wan often appear here before ComfyUI supports them itself, and block swapping lets large models run on smaller cards.
+
+SECourses made three compatibility fixes in this fork: the audio models no longer need torchaudio, the FantasyPortrait models run on ONNX Runtime, and a check that failed on newer ComfyUI versions is guarded. The SECourses ComfyUI installer uses this version.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=8cMIwS9qo4M"><img src="https://img.youtube.com/vi/8cMIwS9qo4M/maxresdefault.jpg" width="100%" alt="Make Any Photo Talk and Sing: MultiTalk Wan 2.1 Tutorial for Windows and Cloud GPUs (ComfyUI)"></a><br><a href="https://www.youtube.com/watch?v=8cMIwS9qo4M"><b>Make Any Photo Talk and Sing: MultiTalk Wan 2.1 Tutorial for Windows and Cloud GPUs (ComfyUI)</b></a><br><a href="https://furkangozukara.com/videos/turn-one-photo-into-a-talking-or-singing-video-multitalk-wan-2-1-full/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=wgCtUeog41g"><img src="https://img.youtube.com/vi/wgCtUeog41g/maxresdefault.jpg" width="100%" alt="MultiTalk Upgraded for Wan 2.1: Pick Loyal or Animated, Then Make Any Photo Sing"></a><br><a href="https://www.youtube.com/watch?v=wgCtUeog41g"><b>MultiTalk Upgraded for Wan 2.1: Pick Loyal or Animated, Then Make Any Photo Sing</b></a><br><a href="https://furkangozukara.com/videos/make-a-photo-sing-and-talk-multitalk-for-wan-2-1-with-upgraded/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=3BFDcO2Ysu4"><img src="https://img.youtube.com/vi/3BFDcO2Ysu4/maxresdefault.jpg" width="100%" alt="Wan 2.2 Is the King of AI Video Now: 8-Step Lightning LoRA Presets Tested"></a><br><a href="https://www.youtube.com/watch?v=3BFDcO2Ysu4"><b>Wan 2.2 Is the King of AI Video Now: 8-Step Lightning LoRA Presets Tested</b></a><br><a href="https://furkangozukara.com/videos/wan-2-2-vs-wan-2-1-same-prompt-huge-difference-in-ai-video-8-step/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/): ComfyUI auto installer that sets up Sage Attention, Triton, xFormers and Flash Attention in one click, with ready presets for image, video and lip sync models.
+- [Wan 2.2 Local Video Generation Requirements and Setup Guide](https://furkangozukara.com/guides/wan-2-2-local-video-generation-guide/): Wan 2.2 local video generation requirements explained, with VRAM per model, supported GPUs, Windows software and the fastest 1-click SwarmUI and Wan2GP setups.
+- [MultiTalk Levelled Up: New ComfyUI Workflows for Better Animation](https://furkangozukara.com/apps/multitalk-levelled-up-new-comfyui-workflows-for-better-animation/): MultiTalk turns a static image and audio into talking and singing videos; 4 new ComfyUI workflow categories give better animation at the same VRAM and speed.
+- [Best Local AI Video Model 2026: MiniMax H3 vs LTX-2.5 vs Wan 2.2](https://furkangozukara.com/guides/best-local-ai-video-model-minimax-h3-ltx-2-5-wan-2-2/): One photo, one prompt, three models on our RTX 5090: MiniMax H3, LTX-2.5 and Wan 2.2 times, VRAM and frames, picks by VRAM, free ComfyUI and SwarmUI setup.
+- [AI Video Generation and Animation Apps](https://furkangozukara.com/topics/ai-video/): Local and cloud AI video: Wan, FramePack, LTX, Ovi, CogVideoX, MiniMax H3, Henge video studio, talking avatars and lip sync, with 1-click installers and tutorials.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Wan 2.2, FLUX Krea & Qwen Image Upgraded: Fast 8-Step Presets Tutorial](https://www.patreon.com/posts/136878117)**: Wan 2.2, Qwen Image, FLUX and FLUX Krea get new SwarmUI presets after a week of research, and new 8-step LoRAs make Wan 2.2 video and Qwen Image fast. ([guide](https://furkangozukara.com/apps/wan-2-2-flux-krea-qwen-image-upgraded-fast-8-step-presets-tutorial/))
+- **[SwarmUI Latest Updates: Fibo 2.0, FastH3 Omni and New Presets](https://www.patreon.com/posts/173185208)**: SwarmUI update log with the four latest releases; V184 adds the Fibo 2.0, MOSS Image Edit and FastH3 Omni models and grows Amazing SwarmUI Presets to 84. ([guide](https://furkangozukara.com/apps/swarmui-latest-updates-fibo-2-0-fasth3-omni-and-new-presets/))
+- **[SwarmUI Auto Installer & Ultimate Image and Video Model Downloader](https://www.patreon.com/posts/114517862)**: SwarmUI auto installer with extensions plus a unified AI models downloader for SwarmUI, ComfyUI, Automatic1111 and Forge, with 105 ready SwarmUI presets. ([guide](https://furkangozukara.com/apps/swarmui-auto-installer-ultimate-image-and-video-model-downloader/))
+
+## ❓ Questions and answers
+
+**How do I install WanVideoWrapper?**
+
+Run the [SECourses ComfyUI installer](https://www.patreon.com/posts/105023709). It adds this fork and its requirements.
+
+**Should I use the wrapper or native ComfyUI nodes for Wan?**
+
+Its author recommends the native nodes when they support your model. Use the wrapper for models or features that ComfyUI does not have yet.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # ComfyUI wrapper nodes for [WanVideo](https://github.com/Wan-Video/Wan2.1) and related models.
 
 
